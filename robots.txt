@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://citematrix.live/sitemap.xml
+Sitemap: https://aayushmaanwd.github.io/CiteMatrix/sitemap.xml
